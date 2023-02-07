@@ -2,7 +2,7 @@
 
 **Learning the basics of Python:**
 * Python & IDLE;
-* Input and Output Functions;
+* Input and Output, Print functions;
 * Indentation;
 * Variables.
 
