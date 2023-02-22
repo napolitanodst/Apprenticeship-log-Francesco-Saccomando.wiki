@@ -1,1 +1,1 @@
-_Unisannio_
+_Università degli Studi del Sannio_
