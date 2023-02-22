@@ -3,11 +3,11 @@
 
 * [Welcome](https://github.com/napolitanodst/Apprenticeship-log/wiki/1.-WELCOME)
 
-### [[DATASETS]]
+## [[DATASETS]]
 
  * [Useful Datasets](https://github.com/napolitanodst/Apprenticeship-log/wiki/USEFUL-DATASETS)
 
-### [[LOG]]
+## [[LOG]]
 
 * [7/02/23](https://github.com/napolitanodst/Apprenticeship-log/wiki/7-02-2023)
 * [8/02/23](https://github.com/napolitanodst/Apprenticeship-log/wiki/8-02-2023)
