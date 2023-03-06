@@ -14,7 +14,7 @@
 * [13/02/23](https://github.com/napolitanodst/Apprenticeship-log/wiki/13-02-2023)
 * [14/02/23](https://github.com/napolitanodst/Apprenticeship-log/wiki/14-02-2023)
 * [15/02/23](https://github.com/napolitanodst/Apprenticeship-log/wiki/15-02-2023)
-* [20/02/23](https://github.com/napolitanodst/Apprenticeship-log/wikii/20-02-2023)
+* [20/02/23](https://github.com/napolitanodst/Apprenticeship-log/wiki/20-02-2023)
 * [21/02/23](https://github.com/napolitanodst/Apprenticeship-log/wiki/21-02-2023)
 * [22/02/23](https://github.com/napolitanodst/Apprenticeship-log/wiki/22-02-2023)
 * [27/02/23](https://github.com/napolitanodst/Apprenticeship-log/wiki/27-02-2023)
