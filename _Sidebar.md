@@ -8,7 +8,7 @@
  * [Useful Datasets](https://github.com/napolitanodst/Apprenticeship-log/wiki/USEFUL-DATASETS)
 
 ## [[LOG]]
-
+### February:
 * [07/02/23](https://github.com/napolitanodst/Apprenticeship-log/wiki/7-02-2023)
 * [08/02/23](https://github.com/napolitanodst/Apprenticeship-log/wiki/8-02-2023)
 * [13/02/23](https://github.com/napolitanodst/Apprenticeship-log/wiki/13-02-2023)
@@ -18,6 +18,7 @@
 * [21/02/23](https://github.com/napolitanodst/Apprenticeship-log/wiki/21-02-2023)
 * [22/02/23](https://github.com/napolitanodst/Apprenticeship-log/wiki/22-02-2023)
 * [27/02/23](https://github.com/napolitanodst/Apprenticeship-log/wiki/27-02-2023)
+### March:
 * [03/03/23](https://github.com/napolitanodst/Apprenticeship-log/wiki/3-03-2023)
 * [06/03/23](https://github.com/napolitanodst/Apprenticeship-log/wiki/06-03-2023)
 * [07/03/23](https://github.com/napolitanodst/Apprenticeship-log/wiki/7-03-2023)
