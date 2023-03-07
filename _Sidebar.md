@@ -9,7 +9,7 @@
 
 ## [[PAPERS]]
  
- * [Useful Papers]()
+ * [Useful Papers](https://github.com/napolitanodst/Apprenticeship-log/wiki/USEFUL-PAPERS)
 
 ## [[LOG]]
 ### February:
