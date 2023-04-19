@@ -43,4 +43,4 @@
 * [03/04/23](https://github.com/napolitanodst/Apprenticeship-log/wiki/03-04-23)
 * [04/04/23](https://github.com/napolitanodst/Apprenticeship-log/wiki/04-04-23)
 * [05/04/23](https://github.com/napolitanodst/Apprenticeship-log/wiki/05-04-23)
-* [18&19/04/23](https://github.com/napolitanodst/Apprenticeship-log/wiki/18&19-04-23)
+* [18+19/04/23](https://github.com/napolitanodst/Apprenticeship-log/wiki/18&19-04-23)
