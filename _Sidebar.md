@@ -46,4 +46,4 @@
 * [18+19/04/23](https://github.com/napolitanodst/Apprenticeship-log/wiki/18&19-04-23)
 * [26/04/23](https://github.com/napolitanodst/Apprenticeship-log/wiki/26-04-23)
 ### May:
-* [02/05/23]()
+* [02/05/23](https://github.com/napolitanodst/Apprenticeship-log-Francesco-Saccomando/wiki/02-05-23)
